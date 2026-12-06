@@ -1,11 +1,8 @@
 ---
-title: "About"
-layout: single
-ShowReadingTime: false
-ShowToc: false
-ShowBreadCrumbs: false
-ShowPostNavLinks: false
+title: "Home"
 ---
+
+# Zijun Wei
 
 {{< social-icons >}}
 

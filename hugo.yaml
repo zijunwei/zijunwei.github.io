@@ -21,10 +21,6 @@ menu:
       name: Blog
       url: /posts/
       weight: 10
-    - identifier: about
-      name: About
-      url: /about/
-      weight: 30
     - identifier: search
       name: Search
       url: /search/
@@ -50,16 +46,10 @@ params:
   ShowRssButtonInSectionTermList: true
   disableSpecial1stPost: true
 
-  # Home page lists blog posts; recent news lives in the Updates list on the About page
+  # Home page: intro, icons and Updates from content/_index.md, then the blog post list
   mainSections: [posts]
 
-  homeInfoParams:
-    Title: "Hi, I'm zijunwei 👋" # TODO
-    Content: >
-      Technical deep dives are under **[Blog](/posts/)**;
-      more about me and recent news is on **[About](/about/)**.
-
-  # Shown on the home page and on the About page
+  # Icon links shown on the home page (content/_index.md)
   socialIcons:
     - name: googlescholar
       title: Google Scholar
