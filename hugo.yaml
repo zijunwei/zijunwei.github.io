@@ -1,6 +1,6 @@
 baseURL: https://zijunwei.github.io/
 locale: en-us
-title: zijunwei # TODO: change to the name you want shown in the header
+title: Zijun Wei
 theme: PaperMod
 
 # Correct word counts and reading time for Chinese text
@@ -33,7 +33,7 @@ menu:
 params:
   env: production
   description: "Deep dives into technology, plus personal updates."
-  author: zijunwei # TODO: your name
+  author: Zijun Wei
   defaultTheme: auto # follows the reader's light/dark setting
   ShowReadingTime: true
   ShowPostNavLinks: true
