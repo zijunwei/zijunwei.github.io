@@ -29,10 +29,6 @@ menu:
       name: About
       url: /about/
       weight: 30
-    - identifier: archives
-      name: Archive
-      url: /archives/
-      weight: 40
     - identifier: search
       name: Search
       url: /search/
