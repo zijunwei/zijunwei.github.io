@@ -2,8 +2,6 @@
 title: "Home"
 ---
 
-# Zijun Wei
-
 {{< social-icons >}}
 
 ## Updates
