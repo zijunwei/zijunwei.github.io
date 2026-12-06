@@ -1,0 +1,104 @@
+baseURL: https://zijunwei.github.io/
+locale: en-us
+title: zijunwei # TODO: change to the name you want shown in the header
+theme: PaperMod
+
+# Correct word counts and reading time for Chinese text
+hasCJKLanguage: true
+enableRobotsTXT: true
+enableEmoji: true
+
+pagination:
+  pagerSize: 10
+
+# Search needs the JSON index on the home page
+outputs:
+  home: [HTML, RSS, JSON]
+
+menu:
+  main:
+    - identifier: posts
+      name: Blog
+      url: /posts/
+      weight: 10
+    - identifier: updates
+      name: Updates
+      url: /updates/
+      weight: 20
+    - identifier: about
+      name: About
+      url: /about/
+      weight: 30
+    - identifier: archives
+      name: Archive
+      url: /archives/
+      weight: 40
+    - identifier: search
+      name: Search
+      url: /search/
+      weight: 50
+    - identifier: tags
+      name: Tags
+      url: /tags/
+      weight: 60
+
+params:
+  env: production
+  description: "Deep dives into technology, plus personal updates."
+  author: zijunwei # TODO: your name
+  defaultTheme: auto # follows the reader's light/dark setting
+  ShowReadingTime: true
+  ShowPostNavLinks: true
+  ShowBreadCrumbs: true
+  ShowCodeCopyButtons: true
+  ShowWordCount: false
+  ShowToc: true
+  TocOpen: false
+  ShowShareButtons: false
+  ShowRssButtonInSectionTermList: true
+  disableSpecial1stPost: true
+
+  # Home page lists blog posts only; updates live on their own page
+  mainSections: [posts]
+
+  homeInfoParams:
+    Title: "Hi, I'm zijunwei 👋" # TODO
+    Content: >
+      TODO: one or two sentences about who you are and what you write about.
+      Long-form technical deep dives are under **[Blog](/posts/)**;
+      shorter news is under **[Updates](/updates/)**.
+
+  socialIcons:
+    - name: github
+      url: https://github.com/zijunwei
+    - name: rss
+      url: /index.xml
+
+  fuseOpts:
+    isCaseSensitive: false
+    shouldSort: true
+    location: 0
+    distance: 1000
+    threshold: 0.4
+    minMatchCharLength: 0
+    keys: [title, permalink, summary, content]
+
+markup:
+  goldmark:
+    renderer:
+      unsafe: true # allow raw HTML in Markdown (for embeds / small interactive widgets)
+    extensions:
+      # Math: $...$ inline, $$...$$ block; rendered to HTML at build time by KaTeX
+      passthrough:
+        enable: true
+        delimiters:
+          inline:
+            - ['$', '$']
+            - ['\(', '\)']
+          block:
+            - ['$$', '$$']
+            - ['\[', '\]']
+  highlight:
+    noClasses: false
+    codeFences: true
+    guessSyntax: true
