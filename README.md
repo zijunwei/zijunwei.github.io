@@ -16,9 +16,10 @@ Remove `draft: true` from a post's front matter to publish it, then commit and p
 | Path | What |
 |---|---|
 | `hugo.yaml` | Site config: title, menu, icon links |
-| `content/_index.md` | Home page: greeting, icon links and the Updates list (newest first) |
+| `content/_index.md` | Home page: icon links and the Updates list (newest first) |
 | `content/posts/` | Blog posts (deep dives) |
-| `layouts/` | Small overrides: KaTeX math rendering |
+| `content/search.md`, `content/archives.md` | Search and Archive pages; not in the menu, reachable at `/search/` and `/archives/` (tags at `/tags/`) |
+| `layouts/` | Small additions: KaTeX math rendering, `social-icons` shortcode |
 | `themes/PaperMod/` | Theme (git submodule — don't edit; override in `layouts/` instead) |
 | `.github/workflows/deploy.yml` | Build and deploy to GitHub Pages |
 

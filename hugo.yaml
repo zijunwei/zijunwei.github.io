@@ -11,7 +11,7 @@ enableEmoji: true
 pagination:
   pagerSize: 10
 
-# Search needs the JSON index on the home page
+# The search page (/search/) needs the JSON index on the home page
 outputs:
   home: [HTML, RSS, JSON]
 
@@ -44,7 +44,7 @@ params:
   ShowRssButtonInSectionTermList: false # RSS feed still exists at /index.xml and /posts/index.xml
   disableSpecial1stPost: true
 
-  # Home page: intro, icons and Updates from content/_index.md, then the blog post list
+  # Home page: icon links and Updates from content/_index.md, then the blog post list
   mainSections: [posts]
 
   # Icon links shown on the home page (content/_index.md)
