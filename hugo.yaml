@@ -41,7 +41,7 @@ params:
   ShowToc: true
   TocOpen: false
   ShowShareButtons: false
-  ShowRssButtonInSectionTermList: true
+  ShowRssButtonInSectionTermList: false # RSS feed still exists at /index.xml and /posts/index.xml
   disableSpecial1stPost: true
 
   # Home page: intro, icons and Updates from content/_index.md, then the blog post list
