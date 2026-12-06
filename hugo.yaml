@@ -21,10 +21,6 @@ menu:
       name: Blog
       url: /posts/
       weight: 10
-    - identifier: updates
-      name: Updates
-      url: /updates/
-      weight: 20
     - identifier: about
       name: About
       url: /about/
@@ -54,15 +50,15 @@ params:
   ShowRssButtonInSectionTermList: true
   disableSpecial1stPost: true
 
-  # Home page lists blog posts only; updates live on their own page
+  # Home page lists blog posts; recent news lives in the Updates list on the About page
   mainSections: [posts]
 
   homeInfoParams:
     Title: "Hi, I'm zijunwei 👋" # TODO
     Content: >
       TODO: one or two sentences about who you are and what you write about.
-      Long-form technical deep dives are under **[Blog](/posts/)**;
-      shorter news is under **[Updates](/updates/)**.
+      Technical deep dives are under **[Blog](/posts/)**;
+      more about me and recent news is on **[About](/about/)**.
 
   socialIcons:
     - name: github
